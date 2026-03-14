@@ -1,0 +1,23 @@
+/* Custom Styles */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Custom utility for the section headers to match the image style */
+.section-title {
+    @apply text-xl font-black uppercase border-b-2 border-gray-300 pb-1 mb-3 mt-4 tracking-wide;
+}
+
+/* Print optimization to ensure it looks great when saved as PDF */
+@media print {
+    body {
+        background-color: white;
+        padding: 0;
+    }
+    .shadow-lg {
+        box-shadow: none;
+    }
+}
